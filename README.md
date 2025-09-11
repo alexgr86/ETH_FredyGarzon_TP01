@@ -1,5 +1,16 @@
 # TRABAJO PRACTICO 01
+
+# PRESENTACION
 ## Nombre: Fredy Garzon R.
+
+## Intereses como desarrollardor
+Me gusta mucho el desarrollo en general y ver como solucionar problemas de la vida diaria usando programacion.
+Dentro de los diferentes intereses, me llama mucho la atencion todo lo relacionado a DEFI y Web 3.
+
+Me gusta mucho aprende lenguajes de programacion como Go, Java, etc.
+
+## Metas
+Quiero poder crear contratos inteligentes y poder lograr entender como son los mecanismos que se usan. 
 
 
 ## MULTI FIRMA
